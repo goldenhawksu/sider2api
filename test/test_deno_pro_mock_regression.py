@@ -1080,7 +1080,7 @@ def test_queued_request_rechecks_gate_after_wake(gate_stack):
     直接 fetch 上游, 白白消耗一次额度。修复后执行顺序是
     预检 -> 排队 -> 二次检查并原子扣配额 -> fetch。
     """
-    model = "llama-3.3-70b"
+    model = "qwen3-max"
     body = {
         "model": model,
         "messages": [{"role": "user", "content": "MOCK_SLOW_1135"}],
@@ -1435,7 +1435,7 @@ def test_local_gate_429_is_rendered_in_caller_protocol(strict_quota_stack):
     base = strict_quota_stack["base_url"]
     models = {
         "openai": "grok-4.6",
-        "responses": "llama-3",
+        "responses": "gpt-6.3-astra",
         "anthropic": "claude-opus-5",
         "gemini": "gemini-3.8-flash",
     }

@@ -141,6 +141,27 @@ const MODEL_MAPPING: Record<string, string> = {
   "gpt-6-luna": "gpt-6-luna",
   "gpt-6.1-sol": "gpt-6.1-sol",
   "gpt-6.1-terra": "gpt-6.1-terra",
+  "gpt-4.1": "gpt-4.1",
+  "gpt-5": "gpt-5",
+  "gpt-5-mini": "gpt-5-mini",
+  "gpt-5.1": "gpt-5.1",
+  "gpt-5.1-think": "gpt-5.1-think",
+  "gpt-6.2-sol": "gpt-6.2-sol",
+  "gpt-6.2-astra": "gpt-6.2-astra",
+  "gpt-6.3-astra": "gpt-6.3-astra",
+  "gpt-5.2": "gpt-5.2",
+  "gpt-5.2-think": "gpt-5.2-think",
+  "gpt-5.3": "gpt-5.3",
+  "gpt-5.4": "gpt-5.4",
+  "o4-mini": "o4-mini",
+  "o3": "o3",
+  "o1": "o1",
+  "o3-mini": "o3-mini",
+  "gpt-4o": "gpt-4o",
+  "gpt-4o-mini": "gpt-4o-mini",
+  "gpt-4.5": "gpt-4.5",
+  "o1-mini": "o1-mini",
+  "gpt-4": "gpt-4",
 
   // Claude 系列
   "claude-opus-4.8": "claude-opus-4.8",
@@ -158,6 +179,25 @@ const MODEL_MAPPING: Record<string, string> = {
   "claude-haiku-5.5": "claude-haiku-5.5",
   "claude-opus-5.5": "claude-opus-5.5",
   "claude-sonnet-5.5": "claude-sonnet-5.5",
+  "claude-4.1-opus": "claude-4.1-opus",
+  "claude-4.1-opus-think": "claude-4.1-opus-think",
+  "claude-4-opus": "claude-4-opus",
+  "claude-4-opus-think": "claude-4-opus-think",
+  "claude-3-opus": "claude-3-opus",
+  "claude-opus-5.6": "claude-opus-5.6",
+  "claude-fable-5": "claude-fable-5",
+  "claude-fable-5-think": "claude-fable-5-think",
+  "claude-fable-5.2": "claude-fable-5.2",
+  "claude-3.5-sonnet": "claude-3.5-sonnet",
+  "claude-3.7-sonnet": "claude-3.7-sonnet",
+  "claude-3.7-sonnet-think": "claude-3.7-sonnet-think",
+  "claude-4-sonnet": "claude-4-sonnet",
+  "claude-4-sonnet-think": "claude-4-sonnet-think",
+  "claude-4.5-sonnet": "claude-4.5-sonnet",
+  "claude-4.5-sonnet-think": "claude-4.5-sonnet-think",
+  "claude-sonnet-5.6": "claude-sonnet-5.6",
+  "claude-3-haiku": "claude-3-haiku",
+  "claude-3.5-haiku": "claude-3.5-haiku",
 
   // Gemini 系列
   "gemini-2.5-pro": "gemini-2.5-pro",
@@ -179,6 +219,11 @@ const MODEL_MAPPING: Record<string, string> = {
   "gemini-3.1-pro-think": "gemini-3.1-pro-think",
   "gemini-4-argon": "gemini-4-argon",
   "gemini-4-argon-think": "gemini-4-argon-think",
+  "gemini-4-hydrogen": "gemini-4-hydrogen",
+  "gemini-4-neon": "gemini-4-neon",
+  "gemini-2.5-flash": "gemini-2.5-flash",
+  "gemini-2.0-flash": "gemini-2.0-flash",
+  "gemini-1.5-flash": "gemini-1.5-flash",
 
   // DeepSeek 系列
   "deepseek-v4-flash": "deepseek-v4-flash",
@@ -191,6 +236,7 @@ const MODEL_MAPPING: Record<string, string> = {
   "deepseek-v3.2": "deepseek-v3.2",
   "deepseek-v3.2-think": "deepseek-v3.2-think",
   "deepseek-r1-distill-llama-70b": "deepseek-r1-distill-llama-70b",
+  "deepseek-chat": "deepseek-chat",
 
   // 其他模型
   "grok-4": "grok-4",
@@ -202,11 +248,11 @@ const MODEL_MAPPING: Record<string, string> = {
   "llama-3.1-405b": "llama-3.1-405b",
   "glm-5.3-flash": "glm-5.3-flash",
   "qwen3.8-max-think": "qwen3.8-max-think",
-  "llama-3.3-70b": "llama-3.3-70b",
-  "llama-3": "llama-3",
+  "qwen3-max": "qwen3-max",
+  "qwen3-max-think": "qwen3-max-think",
 
   // 默认智能路由
-  "sider": "sider"
+  "sider": "sider",
 };
 
 // 模型创建时间 (Unix 时间戳 - 使用 2024-01-01 作为基准)
